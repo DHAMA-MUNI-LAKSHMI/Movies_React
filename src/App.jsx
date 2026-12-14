@@ -14,9 +14,9 @@ function App() {
       {/* <nav className='navbar'>Navbar Content</nav>
        */}
        <Navbar/>
-       <MovieList type ="popular" tiltle="popular" emoji={Fire}/>
-       <MovieList type ="top_rated" tiltle="Top Rated" emoji={Star}/>
-       <MovieList type ="upcoming" tiltle="Upcoming" emoji={Party}/>
+       <MovieList type ="popular" title="Popular" emoji={Fire}/>
+       <MovieList type ="top_rated" title="Top Rated" emoji={Star}/>
+       <MovieList type ="upcoming" title="Upcoming" emoji={Party}/>
 
     </div>
   )

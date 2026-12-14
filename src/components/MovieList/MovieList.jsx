@@ -37,9 +37,9 @@ export default function MovieList({type, title, emoji}){
         console.log(error.message)
         setError(error.message)
        })    
-       .finally(
-        setLoading(false)
-       )
+       .finally(() => {
+            setLoading(false)
+        })
         
 
     },[])
@@ -76,7 +76,7 @@ export default function MovieList({type, title, emoji}){
             {/* Header */}
             <header className="movie_list_header align_center">
                 <h2 className="movie_list_heading align_center">
-                    {type}
+                    {title}
                     <img src={emoji} alt={`${emoji} icon`} className='navbar_emoji' />
                 </h2>
                 <div className="movie_list_fs align_center">
