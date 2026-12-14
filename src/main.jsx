@@ -7,7 +7,7 @@ import { BrowserRouter } from 'react-router-dom'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
 
-  <BrowserRouter basename="/Movies">
+  <BrowserRouter basename="/Movies_React">
     <App />
   </BrowserRouter>
 )
